@@ -1,0 +1,15 @@
+name: test
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-13, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@master
+      - run: brew install cxpm-dev/tap/cxpm
+      - run: brew test cxpm-dev/tap/cxpm
+      - run: cxpm --version
+      - run: brew audit --strict cxpm-dev/tap/cxpm || true
