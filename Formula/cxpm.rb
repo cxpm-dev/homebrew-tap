@@ -1,24 +1,24 @@
 class Cxpm < Formula
   desc "All-in-one C++ toolchain: create, build, run, test and add libraries"
   homepage "https://cxpm.dev"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/cxpm-dev/cxpm/releases/download/v1.0.0/cxpm-aarch64-apple-darwin.tar.gz"
-      sha256 "0b8765aceebc3fbcafba9ed5e7c8f8b687ee16477d6eef9c89b105fbcd0d159c"
+      url "https://github.com/cxpm-dev/cxpm/releases/download/v1.1.0/cxpm-aarch64-apple-darwin.tar.gz"
+      sha256 "8a4f2f3f4a049274a338481f66dd05e46dd216f9710b567fd79d7a434d53dace"
     end
     on_intel do
-      url "https://github.com/cxpm-dev/cxpm/releases/download/v1.0.0/cxpm-x86_64-apple-darwin.tar.gz"
-      sha256 "0d4b9704504b765259e4452608743072216e6e905e4c2465c726b43d2f5be399"
+      url "https://github.com/cxpm-dev/cxpm/releases/download/v1.1.0/cxpm-x86_64-apple-darwin.tar.gz"
+      sha256 "2bdce1056f69ecfeeafc29724919d733b3eb202520ed2b6f46b114292f9f5f84"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cxpm-dev/cxpm/releases/download/v1.0.0/cxpm-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f115e4ccbededcabbfc4743922ca1cdca0b6b282a72f78a3410c0bcb6fd324f1"
+      url "https://github.com/cxpm-dev/cxpm/releases/download/v1.1.0/cxpm-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4cc8afae62778e2ffaf5ac68582978e900155f5be63d31597a8bd3c45697da02"
     end
   end
 
